@@ -1,0 +1,5 @@
+Skanowanie: google.com
+Data: 2026-04-23 17:56:23.939127
+Otwarte porty:
+80
+443

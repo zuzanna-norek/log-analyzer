@@ -1,0 +1,8 @@
+=== RAPORT ANALIZY LOGÓW ===
+
+Liczba otwartych portów: 2
+Liczba unikalnych portów: 2
+
+Najczêstsze porty:
+Port 80: 1 razy
+Port 443: 1 razy
